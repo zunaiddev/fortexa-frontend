@@ -6,4 +6,10 @@
     --color-duskblue: #415A77;
     --color-levendergrey: #778DA9;
     --color-alabastergrey: #E0E1DD;
+    --color-mainBg: #10151B;
+    --color-border: oklch(34% .012 245);
+}
+
+@theme {
+    --font-roboto: "Roboto", system-ui, sans-serif;
 }

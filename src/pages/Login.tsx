@@ -1,9 +1,8 @@
 import Container from "../components/Container.tsx";
 import {useForm} from "react-hook-form";
 import type {AuthFormData} from "../utils/types.ts";
-import AuthForm from "../components/AuthForm.tsx";
-import AuthH1 from "../components/AuthH1.tsx";
-import InputField from "../components/InputField.tsx";
+import AuthForm from "../components/Forms/AuthForm.tsx";
+import InputField from "../components/Fields/InputField.tsx";
 import Button from "../components/Button.tsx";
 import {Link} from "react-router-dom";
 
@@ -28,7 +27,6 @@ function Login() {
     return (
         <Container className="p-3">
             <AuthForm onSubmit={handleSubmit(onSubmit)}>
-                <AuthH1>Welcome Back</AuthH1>
                 <InputField register={register("username", {
                     required: "Enter username"
                 })} label="Username" error={errors.username} disabled={isSubmitting} autoComplete="username"/>

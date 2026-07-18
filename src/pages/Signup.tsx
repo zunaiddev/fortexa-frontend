@@ -1,11 +1,11 @@
 import Container from "../components/Container.tsx";
 import {useForm} from "react-hook-form";
 import type {AuthFormData} from "../utils/types.ts";
-import InputField from "../components/InputField.tsx";
+import InputField from "../components/Fields/InputField.tsx";
 import Button from "../components/Button.tsx";
 import RegEx from "../utils/RegEx.ts";
 import {Link} from "react-router-dom";
-import AuthForm from "../components/AuthForm.tsx";
+import AuthForm from "../components/Forms/AuthForm.tsx";
 import AuthH1 from "../components/AuthH1.tsx";
 
 function Signup() {
