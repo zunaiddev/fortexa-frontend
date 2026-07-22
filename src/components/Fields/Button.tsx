@@ -9,10 +9,7 @@ interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
 function Button({children, className, isSubmitting, ...props}: Props): JSX.Element {
     return (
         <button disabled={isSubmitting} {...props}
-                className={twMerge("bg-blue-600 w-full rounded px-3 py-1.5 " +
-                    "text-white cursor-pointer relative " +
-                    "active:bg-blue-600 hover:bg-blue-700 " +
-                    "disabled:cursor-not-allowed disabled:bg-blue-900 select-none", className)}>
+                className={twMerge("bg-button-primary w-full rounded px-3 py-2 text-white cursor-pointer relative active:bg-blue-600 hover:bg-blue-700 disabled:cursor-not-allowed disabled:bg-gray-500 select-none", className)}>
             <span className={isSubmitting ? "invisible" : "visible"}>{children}</span>
             {isSubmitting && <Loader/>}
         </button>

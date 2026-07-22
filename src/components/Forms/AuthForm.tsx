@@ -1,18 +1,18 @@
 import type {HtmlHTMLAttributes, JSX, ReactNode} from "react";
 import AppLogo from "../AppLogo.tsx";
+import {twMerge} from "tailwind-merge";
 
 interface Props extends HtmlHTMLAttributes<HTMLFormElement> {
     children: ReactNode;
+    className?: string;
 }
 
-function AuthForm({children, ...props}: Props): JSX.Element {
+function AuthForm({children, className, ...props}: Props): JSX.Element {
     return (
-        <form className="px-3 py-4 w-full max-w-md rounded-lg flex justify-center flex-col items-center gap-4"
-              {...props}>
+        <form
+            className={twMerge("px-3 py-4 w-full max-w-md rounded-lg flex justify-center flex-col items-center gap-4", className)}
+            {...props}>
             <AppLogo/>
-            <h1 className="font-roboto text-white text-[2rem] font-medium">
-                Create Your Account
-            </h1>
             {children}
         </form>
     );

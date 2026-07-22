@@ -8,6 +8,8 @@
     --color-alabastergrey: #E0E1DD;
     --color-mainBg: #10151B;
     --color-border: oklch(34% .012 245);
+    --color-button-primary: #1D63ED;
+    --color-error-text: #E65264;
 }
 
 @theme {

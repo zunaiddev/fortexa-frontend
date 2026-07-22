@@ -6,7 +6,9 @@ interface Props {
 
 function AuthH1({children}: Props): JSX.Element {
     return (
-        <h1 className="font-bold text-white mb-4 text-lg">{children}</h1>
+        <h1 className="font-roboto text-white text-[2rem] font-medium">
+            {children}
+        </h1>
     );
 }
 
