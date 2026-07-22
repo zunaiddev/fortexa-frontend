@@ -34,7 +34,7 @@ function InputField({register, error, label, type = "text", ...props}: Props): J
                 />
 
                 <label
-                    className={`absolute left-2.5 bg-mainBg px-1 ${error ? "text-error-text" : "text-slate-400"} text-sm transition-all duration-200 origin-left -top-2.5 scale-90 peer-placeholder-shown:top-3 peer-placeholder-shown:scale-100 peer-focus:-top-2.5 peer-focus:scale-90`}
+                    className={`pointer-events-none absolute left-2.5 bg-mainBg px-1 ${error ? "text-error-text" : "text-slate-400"} text-sm transition-all duration-200 origin-left -top-2.5 scale-90 peer-placeholder-shown:top-3 peer-placeholder-shown:scale-100 peer-focus:-top-2.5 peer-focus:scale-90`}
                 >
                     {label}
                 </label>

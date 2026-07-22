@@ -6,8 +6,8 @@ import InputField from "../components/Fields/InputField.tsx";
 import Button from "../components/Fields/Button.tsx";
 import AuthH1 from "../components/AuthH1.tsx";
 import StraightLine from "../components/StraightLine.tsx";
-import OAuthButton from "../components/Fields/OAuthButton.tsx";
-import AuthSwitchLink from "../components/AuthSwirchLink.tsx";
+import LinkField from "../components/LinkField.tsx";
+import OAuthButtons from "../components/Fields/OAuthButtons.tsx";
 
 function Login() {
     const {
@@ -36,20 +36,27 @@ function Login() {
                     required: "Enter username"
                 })} label="Username" error={errors.username} disabled={isSubmitting} autoComplete="username"/>
 
-                <InputField type="password" register={register("password", {
-                    required: "Enter Password"
-                })} label="Password" error={errors.password} disabled={isSubmitting} autoComplete="current-password"/>
-                <Button isSubmitting={isSubmitting} className="mt-1">Signup</Button>
+                <div className="w-full flex flex-col  items-end gap-2">
+                    <InputField type="password" register={register("password", {
+                        required: "Enter Password"
+                    })} label="Password" error={errors.password} disabled={isSubmitting}
+                                autoComplete="current-password"/>
+                    <LinkField to="/auth/forgot-username" text=""
+                               linkText="Forget Password?" disabled={isSubmitting}/>
+                </div>
 
-                <StraightLine className="my-5"/>
+                <Button isSubmitting={isSubmitting} className="mt-1">Login</Button>
 
-                <OAuthButton type="GOOGLE" disabled={false} onClick={() => {
-                }}/>
+                <StraightLine/>
 
-                <OAuthButton type="GITHUB" disabled={false} onClick={() => {
-                }}/>
+                <OAuthButtons disabled={isSubmitting}/>
 
-                <AuthSwitchLink to="/auth/signup" text="Don't have an account?" linkText="Sign up"/>
+                <div className="space-y-2 mt-5">
+                    <LinkField to="/auth/signup" text="Don't have an account?" linkText="Sign up"
+                               disabled={isSubmitting}/>
+                    <LinkField to="/auth/forgot-username" text="Forgot your username?"
+                               linkText="Find it here" disabled={isSubmitting}/>
+                </div>
             </AuthForm>
         </Container>
     );

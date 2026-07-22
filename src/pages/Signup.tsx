@@ -4,9 +4,12 @@ import type {AuthFormData} from "../utils/types.ts";
 import InputField from "../components/Fields/InputField.tsx";
 import Button from "../components/Fields/Button.tsx";
 import RegEx from "../utils/RegEx.ts";
-import {Link} from "react-router-dom";
 import AuthForm from "../components/Forms/AuthForm.tsx";
 import AuthH1 from "../components/AuthH1.tsx";
+import LinkField from "../components/LinkField.tsx";
+import StraightLine from "../components/StraightLine.tsx";
+import OAuthButtons from "../components/Fields/OAuthButtons.tsx";
+import PasswordStrengthLine from "../components/Fields/PasswordStrengthLine.tsx";
 
 function Signup() {
     const {
@@ -44,12 +47,26 @@ function Signup() {
                         value: RegEx.password.reg,
                         message: RegEx.password.message
                     }
-                })} label="Password" error={errors.password} disabled={isSubmitting} autoComplete="new-password"/>
+                })} label="Enter Password" error={errors.password} disabled={isSubmitting} autoComplete="new-password"/>
 
-                <Button isSubmitting={isSubmitting} className="mt-4">Signup</Button>
+                <PasswordStrengthLine password="sumyy"/>
 
-                <Link to={"/auth/login"} className={isSubmitting ? "pointer-events-none select-none" : ""}>Not Have an
-                    account login</Link>
+                <InputField type="password" register={register("password", {
+                    required: "Password Don't Match",
+                    pattern: {
+                        value: RegEx.password.reg,
+                        message: RegEx.password.message
+                    }
+                })} label="Confirm Password" error={errors.password} disabled={isSubmitting}
+                            autoComplete="new-password"/>
+
+                <Button isSubmitting={isSubmitting} className="mt-1">Signup</Button>
+
+                <StraightLine/>
+                <OAuthButtons disabled={false}/>
+
+                <LinkField to="/auth/login" text="Already have an account?"
+                           linkText="Log in"/>
             </AuthForm>
         </Container>
     );
