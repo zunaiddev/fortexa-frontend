@@ -10,7 +10,7 @@ interface Props extends HtmlHTMLAttributes<HTMLFormElement> {
 function AuthForm({children, className, ...props}: Props): JSX.Element {
     return (
         <form
-            className={twMerge("px-3 py-4 w-full max-w-md rounded-lg flex justify-center flex-col items-center gap-4", className)}
+            className={twMerge("relative px-3 py-4 w-full max-w-md rounded-lg flex justify-center flex-col items-center gap-4", className)}
             {...props}>
             <AppLogo/>
             {children}

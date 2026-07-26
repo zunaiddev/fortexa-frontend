@@ -5,11 +5,12 @@ import InputField from "../components/Fields/InputField.tsx";
 import Button from "../components/Fields/Button.tsx";
 import RegEx from "../utils/RegEx.ts";
 import AuthForm from "../components/Forms/AuthForm.tsx";
-import AuthH1 from "../components/AuthH1.tsx";
+import H1 from "../components/Elements/H1.tsx";
 import LinkField from "../components/LinkField.tsx";
 import StraightLine from "../components/StraightLine.tsx";
 import OAuthButtons from "../components/Fields/OAuthButtons.tsx";
 import PasswordStrengthLine from "../components/Fields/PasswordStrengthLine.tsx";
+import BlockView from "../components/Elements/BlockView.tsx";
 
 function Signup() {
     const {
@@ -32,7 +33,7 @@ function Signup() {
     return (
         <Container className="p-3">
             <AuthForm onSubmit={handleSubmit(onSubmit)}>
-                <AuthH1>Create An Account</AuthH1>
+                <H1>Create An Account</H1>
                 <InputField register={register("username", {
                     required: "Enter username",
                     pattern: {
@@ -67,6 +68,7 @@ function Signup() {
 
                 <LinkField to="/auth/login" text="Already have an account?"
                            linkText="Log in"/>
+                <BlockView isSubmitting={isSubmitting}/>
             </AuthForm>
         </Container>
     );

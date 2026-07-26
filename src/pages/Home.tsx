@@ -1,17 +1,21 @@
 import Container from "../components/Container.tsx";
 import {Link} from "react-router-dom";
+import {APP_NAME} from "../constants/constants.ts";
 
 function Home() {
     return (
         <Container className="relative min-h-screen overflow-hidden justify-start items-stretch p-0">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(65,90,119,0.45),_transparent_35%),radial-gradient(circle_at_top_right,_rgba(224,225,221,0.12),_transparent_30%),linear-gradient(180deg,#0D1B2A_0%,#08111D_100%)]"/>
+            <div
+                className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(65,90,119,0.45),_transparent_35%),radial-gradient(circle_at_top_right,_rgba(224,225,221,0.12),_transparent_30%),linear-gradient(180deg,#0D1B2A_0%,#08111D_100%)]"/>
             <div className="absolute left-[-8rem] top-24 h-64 w-64 rounded-full bg-duskblue/20 blur-3xl"/>
             <div className="absolute right-[-6rem] top-16 h-72 w-72 rounded-full bg-alabastergrey/10 blur-3xl"/>
-            <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col gap-10 px-4 py-8 sm:px-6 lg:px-8">
-                <header className="flex flex-col gap-4 rounded-3xl border border-white/10 bg-white/5 px-5 py-4 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
+            <div
+                className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col gap-10 px-4 py-8 sm:px-6 lg:px-8">
+                <header
+                    className="flex flex-col gap-4 rounded-3xl border border-white/10 bg-white/5 px-5 py-4 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
                     <div>
                         <p className="text-xs font-semibold uppercase tracking-[0.35em] text-alabastergrey/70">
-                            Fortexa
+                            {APP_NAME}
                         </p>
                         <h1 className="mt-1 text-2xl font-semibold text-white sm:text-3xl">
                             Secure conversations, built to feel fast.
@@ -35,7 +39,8 @@ function Home() {
 
                 <main className="grid flex-1 items-center gap-8 lg:grid-cols-[1.25fr_0.75fr]">
                     <section className="space-y-8">
-                        <div className="inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-alabastergrey/80 backdrop-blur">
+                        <div
+                            className="inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-alabastergrey/80 backdrop-blur">
                             <span className="h-2 w-2 rounded-full bg-emerald-400"/>
                             Live chat workspace for teams and individuals
                         </div>
@@ -43,7 +48,8 @@ function Home() {
                         <div className="max-w-3xl space-y-6">
                             <h2 className="text-5xl font-black tracking-tight text-white sm:text-6xl lg:text-7xl">
                                 One place to
-                                <span className="block bg-gradient-to-r from-alabastergrey via-white to-duskblue bg-clip-text text-transparent">
+                                <span
+                                    className="block bg-gradient-to-r from-alabastergrey via-white to-duskblue bg-clip-text text-transparent">
                                     start, chat, and scale.
                                 </span>
                             </h2>
@@ -74,7 +80,8 @@ function Home() {
                                 {value: "< 2s", label: "fast route to chat"},
                                 {value: "24/7", label: "always accessible"},
                             ].map((item) => (
-                                <div key={item.label} className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur">
+                                <div key={item.label}
+                                     className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur">
                                     <p className="text-2xl font-bold text-white">{item.value}</p>
                                     <p className="mt-1 text-sm text-alabastergrey/70">{item.label}</p>
                                 </div>
@@ -83,7 +90,8 @@ function Home() {
                     </section>
 
                     <aside className="grid gap-4">
-                        <div className="rounded-3xl border border-white/10 bg-prussianblue/80 p-5 shadow-2xl shadow-black/20 backdrop-blur">
+                        <div
+                            className="rounded-3xl border border-white/10 bg-prussianblue/80 p-5 shadow-2xl shadow-black/20 backdrop-blur">
                             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-alabastergrey/60">
                                 Highlights
                             </p>

@@ -4,7 +4,7 @@ import type {AuthFormData} from "../utils/types.ts";
 import AuthForm from "../components/Forms/AuthForm.tsx";
 import InputField from "../components/Fields/InputField.tsx";
 import Button from "../components/Fields/Button.tsx";
-import AuthH1 from "../components/AuthH1.tsx";
+import H1 from "../components/Elements/H1.tsx";
 import StraightLine from "../components/StraightLine.tsx";
 import LinkField from "../components/LinkField.tsx";
 import OAuthButtons from "../components/Fields/OAuthButtons.tsx";
@@ -30,7 +30,7 @@ function Login() {
     return (
         <Container className="p-3">
             <AuthForm onSubmit={handleSubmit(onSubmit)}>
-                <AuthH1>Welcome Back</AuthH1>
+                <H1>Welcome Back</H1>
 
                 <InputField register={register("username", {
                     required: "Enter username"
@@ -41,7 +41,7 @@ function Login() {
                         required: "Enter Password"
                     })} label="Password" error={errors.password} disabled={isSubmitting}
                                 autoComplete="current-password"/>
-                    <LinkField to="/auth/forgot-username" text=""
+                    <LinkField to="/forgot-password" text=""
                                linkText="Forget Password?" disabled={isSubmitting}/>
                 </div>
 

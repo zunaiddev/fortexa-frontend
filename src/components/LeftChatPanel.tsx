@@ -1,9 +1,20 @@
-import SearchInput from "./SearchInput.tsx";
+import H1 from "./Elements/H1.tsx";
+import {APP_NAME} from "../constants/constants.ts";
+import ChatLeftIcon from "../Icons/ChatLeftIcon.tsx";
+import VerticalMenuIcon from "../Icons/VerticalMenuIcon.tsx";
+
 
 function LeftChatPanel() {
     return (
-        <div className=" h-full sm:w-screen sm:max-w-sm p-2 absolute w-screen bg-green-950 sm:relative">
-            <SearchInput/>
+        <div
+            className="h-full sm:w-screen sm:max-w-lg p-2 absolute w-screen bg-slate-950 sm:relative border-2 border-r-gray-500">
+            <div className="flex justify-between items-center pt-3">
+                <H1 className="text-2xl font-bold">{APP_NAME}</H1>
+                <div className="flex gap-3">
+                    <ChatLeftIcon/>
+                    <VerticalMenuIcon/>
+                </div>
+            </div>
         </div>
     );
 }

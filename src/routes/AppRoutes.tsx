@@ -7,6 +7,8 @@ import AuthLayout from "../layout/AuthLayout.tsx";
 import Login from "../pages/Login.tsx";
 import Signup from "../pages/Signup.tsx";
 import ChatScreen from "../pages/ChatScreen.tsx";
+import ForgotPassword from "../pages/ForgotPassword.tsx";
+import ForgotUsername from "../pages/ForgotUsername.tsx";
 
 const router = createBrowserRouter([{
     path: "/",
@@ -35,6 +37,14 @@ const router = createBrowserRouter([{
                     element: <Signup/>
                 }
             ]
+        },
+        {
+            path: "/forgot-password",
+            element: <ForgotPassword/>
+        },
+        {
+            path: "/forgot-username",
+            element: <ForgotUsername/>
         },
         {
             path: "/test",
