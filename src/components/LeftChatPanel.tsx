@@ -2,6 +2,7 @@ import H1 from "./Elements/H1.tsx";
 import {APP_NAME} from "../constants/constants.ts";
 import ChatLeftIcon from "../Icons/ChatLeftIcon.tsx";
 import VerticalMenuIcon from "../Icons/VerticalMenuIcon.tsx";
+import UserChat from "./UserChat.tsx";
 
 
 function LeftChatPanel() {
@@ -14,6 +15,12 @@ function LeftChatPanel() {
                     <ChatLeftIcon/>
                     <VerticalMenuIcon/>
                 </div>
+            </div>
+            <div className="space-y-4 mt-5">
+                <UserChat/>
+                <UserChat/>
+                <UserChat/>
+                <UserChat/>
             </div>
         </div>
     );

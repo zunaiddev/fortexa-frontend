@@ -4,7 +4,7 @@ interface Props extends InputHTMLAttributes<HTMLInputElement> {
     onClick?: () => void;
 }
 
-function SearchInput({onClick, ...props}: Props) {
+function SearchInput({_onClick}: Props) {
     return null;
 }
 

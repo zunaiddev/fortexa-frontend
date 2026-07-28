@@ -26,11 +26,11 @@ function InputField({register, error, label, type = "text", ...props}: Props): J
                 <input
                     type={type === "password" ? (show ? "text" : "password") : type}
                     {...register}
-                    {...props}
                     placeholder=""
                     className={`peer w-full bg-transparent text-white text-sm border outline-none ${
                         error ? "border-error-text" : "border-border"
                     } rounded-md px-3 py-3 ${isPass && "pr-10"}`}
+                    {...props}
                 />
 
                 <label
