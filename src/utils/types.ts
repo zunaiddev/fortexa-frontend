@@ -31,3 +31,24 @@ export interface UserProfile {
     name: string;
     description: string | null;
 }
+
+export interface UserDetails {
+    name: string;
+    desc: string;
+    email: string | null;
+    emailLastUpdated: string;
+    passwordLastUpdated: string;
+    avatar: string | null;
+    createInfo: {
+        createdWith: "GOOGLE" | "GITHUB" | "MANUEL",
+        createdAt: string;
+    },
+    loginHistory: Array<UserLoginHistory>,
+}
+
+export interface UserLoginHistory {
+    name: string;
+    ip: string;
+    timestamp: string;
+    status: "ACTIVE" | "INACTIVE";
+}

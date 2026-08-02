@@ -1,7 +1,5 @@
-import {createBrowserRouter} from "react-router-dom";
+import {createBrowserRouter, Navigate} from "react-router-dom";
 import RootLayout from "../layout/RootLayout.tsx";
-import PublicLayout from "../layout/PublicLayout.tsx";
-import Home from "../pages/Home.tsx";
 import NotFound from "../pages/NotFound.tsx";
 import AuthLayout from "../layout/AuthLayout.tsx";
 import Login from "../pages/Login.tsx";
@@ -19,13 +17,7 @@ const router = createBrowserRouter([{
     children: [
         {
             path: "/",
-            element: <PublicLayout/>,
-            children: [
-                {
-                    index: true,
-                    element: <Home/>
-                }
-            ]
+            element: <Navigate to="/auth/signup"/>,
         },
         {
             path: "/auth",

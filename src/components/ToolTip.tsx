@@ -7,7 +7,7 @@ interface Props {
 
 function Tooltip({children, text}: Props): JSX.Element {
     return (
-        <div className="relative inline-flex group">
+        <div className="relative group">
             {children}
 
             <div
